@@ -1,0 +1,22 @@
+.mrt-table-head-cell-content {
+  width: 100%;
+}
+
+.mrt-table-head-cell-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+
+:where([data-mantine-color-scheme='light']) .m_326d024a {
+    @apply tw-bg-barqbooks-secondary-extraLight tw-border-0 tw-text-barqbooks-primary tw-font-semibold; 
+}
+
+.m_326d024a:where([data-active]) {
+  @apply tw-text-barqbooks-white tw-bg-barqbooks-primary hover:tw-bg-barqbooks-primary hover:tw-font-semibold;
+}
+
+.mrt-table-paper {
+  @apply tw-rounded-none tw-shadow-md tw-backdrop-blur tw-border-none
+}

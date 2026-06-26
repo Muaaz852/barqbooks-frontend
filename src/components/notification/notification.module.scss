@@ -1,0 +1,18 @@
+.root {
+    background-color: "#E2E4E8";
+  }
+  .description,
+  .title {
+    color: "#20232C";
+    font-weight: 500;
+    font-size: 14px;
+  }
+  .icon {
+    background-color: transparent;
+  }
+  .closeButton {
+    color: black;
+    @mixin hover {
+      background-color: rgba(0, 0, 0, 0.1);
+    }
+  }

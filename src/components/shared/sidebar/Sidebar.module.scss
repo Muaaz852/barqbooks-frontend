@@ -1,0 +1,37 @@
+.navbar {
+  width: 300px;
+  padding: 24px;
+  flex-direction: column;
+  border-right: 1px solid
+    light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-4));
+}
+
+.header {
+  padding: 16px 0;
+  padding-top: 0;
+  display: flex;
+  margin-bottom: 8px;
+  color: light-dark(var(--mantine-color-black), var(--mantine-color-white));
+}
+
+.links {
+  flex: 1;
+  margin-left: calc(var(--mantine-spacing-md) * -1);
+  margin-right: calc(var(--mantine-spacing-md) * -1);
+}
+
+.linksInner {
+  padding-top: 16px;
+  padding-left: 12px;
+  padding-bottom: var(--mantine-spacing-xl);
+}
+
+.logout{
+@apply tw-bg-barqbooks-secondary-light
+  // background-color: #F7F8F9 ;
+}
+
+.logout:hover{
+  @apply tw-bg-barqbooks-primary-light
+}
+
